@@ -3,9 +3,10 @@
 A React/Vite landing page for Works by Fennark — digital product engineering, web and mobile apps, AI/ML systems, automation and student project packages.
 
 ## Plans
-- Student — up to ₹15,000 (academic project, Black Book, PPT, viva Q&A and related deliverables)
-- Starter — ₹20,000
-- Professional — ₹35,000
+- Student — up to ₹15,000 (academic project, Black Book, PPT, viva Q&A and related student deliverables)
+- Starter — ₹15,000
+- Professional — ₹20,000
+- Complete — ₹30,000
 - Custom — scoped quotation
 
 ## Local development
