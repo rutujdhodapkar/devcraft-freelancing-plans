@@ -145,6 +145,19 @@ function App() {
             <div><HelpCircle/><h3>How do I get started?</h3><p>Click Start a project and contact us on WhatsApp or email with a short description of what you need.</p></div>
           </div>
         </section>
+
+        <section className="finalContact" id="contact">
+          <div className="contactStamp">FEN / LET'S BUILD</div>
+          <span className="kicker">HAVE AN IDEA? MAKE THE FIRST MOVE.</span>
+          <h2>Your next big thing<br/>starts with a message<span>.</span></h2>
+          <p>Tell us what you're planning. We'll help shape the scope, map the next steps and get the build moving.</p>
+          <div className="finalContactActions">
+            <button className="finalAction finalActionPrimary" onClick={() => openContact()}>Start a project <ArrowRight size={22}/></button>
+            <a className="finalAction" href="https://wa.me/?text=Hi%20Works%20by%20Fennark%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer"><MessageCircle size={21}/> WhatsApp us <ExternalLink size={16}/></a>
+            <a className="finalAction" href="mailto:ceo@fennark.xyz?subject=Project%20Inquiry"><Mail size={21}/> Email us <ExternalLink size={16}/></a>
+          </div>
+          <div className="finalContactDetails"><span>WHATSAPP <b>@rutujdhodapkar</b></span><span>EMAIL <b>ceo@fennark.xyz</b></span></div>
+        </section>
       </main>
 
       <footer><div className="footerBrand"><img src="/fennark-logo.webp" alt="Works by Fennark logo"/><strong>Works by Fennark</strong></div><p>Independent digital studio. Built with intent.</p><div className="footerLinks"><a href="mailto:ceo@fennark.xyz">ceo@fennark.xyz</a><a href="https://github.com/rutujdhodapkar" target="_blank" rel="noreferrer"><Github size={15}/> GitHub</a></div></footer>
