@@ -1,11 +1,11 @@
-# DevCraft Freelancing Plans
+# Works by Fennark
 
-React/Vite landing page for DevCraft project development and technical support plans for diploma students.
+A React/Vite landing page for Works by Fennark — digital product engineering, web and mobile apps, AI/ML systems, automation and student project packages.
 
 ## Plans
-- Starter — ₹15,000
-- Professional — ₹20,000
-- Complete — ₹30,000
+- Student — up to ₹15,000 (academic project, Black Book, PPT, viva Q&A and related deliverables)
+- Starter — ₹20,000
+- Professional — ₹35,000
 - Custom — scoped quotation
 
 ## Local development
@@ -16,8 +16,7 @@ npm run dev
 
 ## GitHub Pages
 The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`.
-
-In GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions** if it is not already selected. Pushes to `main` then build and deploy automatically.
+In GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions** if it is not already selected.
 
 Live URL:
 https://rutujdhodapkar.github.io/devcraft-freelancing-plans/
