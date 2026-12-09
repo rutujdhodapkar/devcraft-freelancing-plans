@@ -19,39 +19,51 @@ const plans = [
     ]
   },
   {
-    name: "Starter", price: "₹20,000", eyebrow: "Business-ready foundation",
-    description: "A focused digital product build for founders and teams who need a reliable first release.",
+    name: "Starter", price: "₹15,000", eyebrow: "Project essentials",
+    description: "A reliable foundation for a focused digital product or software build.",
     featured: false,
     items: [
-      "Discovery & product requirement mapping", "Responsive web application",
-      "Frontend and backend implementation", "Database and API integration",
-      "Authentication & core workflows", "Clean, maintainable source code",
-      "Technical setup documentation", "Functional testing",
+      "Discovery & requirement mapping", "Responsive web application",
+      "Frontend implementation", "Backend and database integration",
+      "Core application workflows", "Clean, organized source code",
+      "Technical setup documentation", "Basic functional testing",
       "Deployment assistance", "2 revision rounds", "Project handover"
     ]
   },
   {
-    name: "Professional", price: "₹35,000", eyebrow: "Most requested",
-    description: "A more complete product build with stronger engineering, integrations and launch support.",
+    name: "Professional", price: "₹20,000", eyebrow: "Most balanced",
+    description: "A polished application with more complete engineering, integrations and launch support.",
     featured: false,
     items: [
-      "Everything in Starter", "Custom UI system & responsive layouts",
-      "Advanced workflows and dashboards", "Third-party API integrations",
-      "Role-based access & permissions", "Performance and security review",
-      "Automated testing for key flows", "Production deployment",
-      "Technical handover session", "3 revision rounds", "30 days post-delivery support"
+      "Everything in Starter", "Modern responsive UI",
+      "Advanced feature development", "API and third-party integrations",
+      "Authentication & role-based access", "System design & architecture",
+      "Test cases & technical results", "Deployment assistance",
+      "Demo walkthrough", "3 revision rounds", "Post-delivery technical support"
     ]
   },
   {
-    name: "Custom", price: "Let's scope it", eyebrow: "Complex builds",
-    description: "For ambitious products, specialized systems and requirements that need a tailored engineering plan.",
+    name: "Complete", price: "₹30,000", eyebrow: "Full project package",
+    description: "End-to-end delivery for larger, more involved applications and production-style requirements.",
     featured: false,
     items: [
-      "Custom product architecture", "AI / ML / deep learning systems",
-      "Mobile & web applications", "Cloud and backend engineering",
-      "IoT & hardware integrations", "APIs and automation workflows",
-      "Data pipelines & analytics", "Security and scalability planning",
-      "Deployment and technical handover", "Tailored support and revisions"
+      "Advanced feature development", "AI / ML / IoT / API integrations",
+      "Production-style architecture", "Database and backend optimization",
+      "Complete source code & technical documentation", "Detailed testing and QA",
+      "Live deployment", "Demo walkthrough",
+      "5 revision rounds", "30 days technical support"
+    ]
+  },
+  {
+    name: "Custom", price: "Let's scope it", eyebrow: "Built around your brief",
+    description: "For ambitious builds, unusual requirements, multiple integrations, or projects that need a tailored plan.",
+    featured: false,
+    items: [
+      "Custom product scope & architecture", "Custom technology stack",
+      "AI / ML / deep learning systems", "Mobile & web applications",
+      "IoT & hardware integrations", "APIs & third-party services",
+      "Data pipelines & automation", "Deployment & handover",
+      "Tailored support & revisions"
     ]
   }
 ];
