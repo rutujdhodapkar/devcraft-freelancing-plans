@@ -5,7 +5,7 @@ import "./styles.css";
 
 const plans = [
   {
-    name: "Student", price: "Up to ₹15,000", eyebrow: "Academic project package",
+    name: "Student", price: "Max ₹15K", eyebrow: "Academic project package",
     description: "Everything students need to complete, document and confidently present an academic project.",
     featured: true,
     items: [
@@ -105,13 +105,13 @@ function App() {
           <div className="plans">
             {plans.map((plan) => <article className={`plan ${plan.featured ? "featured" : ""}`} key={plan.name}>
               {plan.featured && <div className="featuredTag">STUDENT PLAN</div>}
-              <div className="planTop"><span className="eyebrow">{plan.eyebrow}</span><h3>{plan.name}</h3><p>{plan.description}</p><div className="price">{plan.price}</div>{plan.name !== "Custom" && <span className="priceNote">one-time package · final quote after scope</span>}</div>
+              <div className="planTop"><span className="eyebrow">{plan.eyebrow}</span><h3>{plan.name}</h3><p>{plan.description}</p><div className="price">{plan.price}</div>{plan.name !== "Custom" && <span className="priceNote">one-time package · external costs billed separately</span>}</div>
               <div className="divider"/>
               <ul>{plan.items.map(item => <li key={item}><Check size={16}/><span>{item}</span></li>)}</ul>
               <button className={plan.featured ? "planButton bright" : "planButton"} onClick={() => openContact(plan.name)}>{plan.name === "Custom" ? "Discuss your build" : "Start with this plan"} <ArrowRight size={16}/></button>
             </article>)}
           </div>
-          <p className="scopeNote">All pricing is indicative. Final scope, deliverables, timeline and quotation are confirmed before work begins.</p>
+          <p className="scopeNote">All pricing is indicative. API keys, paid third-party APIs, hosting, domains, SMS/email credits, subscriptions and other external services are not included; they are quoted separately and billed at actual cost. Final scope, deliverables and timeline are confirmed before work begins.</p>
         </section>
 
         <section className="darkBand" id="services">
@@ -128,7 +128,7 @@ function App() {
         <section className="section faq" id="faq"><div className="sectionHead"><div><span className="kicker">FAQ</span><h2>Good questions first.</h2></div></div>
           <div className="faqGrid">
             <div><HelpCircle/><h3>What kind of projects do you take?</h3><p>Web and mobile apps, backend systems, AI/ML builds, automation, integrations and student academic projects.</p></div>
-            <div><HelpCircle/><h3>What's included in the Student plan?</h3><p>Academic project development, source code, Black Book, PPT, viva Q&A, diagrams, testing material and handover — scoped up to ₹15,000.</p></div>
+            <div><HelpCircle/><h3>What's included in the Student plan?</h3><p>Academic project development, source code, Black Book, PPT, viva Q&A, diagrams, testing material and handover — with a maximum project fee of ₹15K. API keys and other external costs are separate.</p></div>
             <div><HelpCircle/><h3>Can I request a custom technology stack?</h3><p>Yes. Share your preferred stack and requirements. We'll confirm feasibility and scope before quoting.</p></div>
             <div><HelpCircle/><h3>How do I get started?</h3><p>Click Start a project and contact us on WhatsApp or email with a short description of what you need.</p></div>
           </div>
