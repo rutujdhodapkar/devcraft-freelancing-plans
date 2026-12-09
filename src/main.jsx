@@ -31,18 +31,6 @@ const plans = [
     ]
   },
   {
-    name: "Professional", price: "₹20,000", eyebrow: "Most balanced",
-    description: "A polished application with more complete engineering, integrations and launch support.",
-    featured: false,
-    items: [
-      "Everything in Starter", "Modern responsive UI",
-      "Advanced feature development", "API and third-party integrations",
-      "Authentication & role-based access", "System design & architecture",
-      "Test cases & technical results", "Deployment assistance",
-      "Demo walkthrough", "3 revision rounds", "Post-delivery technical support"
-    ]
-  },
-  {
     name: "Complete", price: "₹30,000", eyebrow: "Full project package",
     description: "End-to-end delivery for larger, more involved applications and production-style requirements.",
     featured: false,
@@ -90,7 +78,7 @@ function App() {
   return (
     <div className="app">
       <header className="nav">
-        <a className="brand" href="#top"><img src="/fennark-logo.webp" alt="Works by Fennark logo" /><span>Works <b>by Fennark</b></span></a>
+        <a className="brand" href="#top"><img src="/fennark-logo.svg" alt="Works by Fennark logo" /><span>Works <b>by Fennark</b></span></a>
         <nav><a href="#plans">Plans</a><a href="#services">What we build</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
         <button className="navCta" onClick={() => openContact()}>Start a project <ArrowRight size={15}/></button>
       </header>
@@ -160,12 +148,12 @@ function App() {
         </section>
       </main>
 
-      <footer><div className="footerBrand"><img src="/fennark-logo.webp" alt="Works by Fennark logo"/><strong>Works by Fennark</strong></div><p>Independent digital studio. Built with intent.</p><div className="footerLinks"><a href="mailto:ceo@fennark.xyz">ceo@fennark.xyz</a><a href="https://github.com/rutujdhodapkar" target="_blank" rel="noreferrer"><Github size={15}/> GitHub</a></div></footer>
+      <footer><div className="footerBrand"><img src="/fennark-logo.svg" alt="Works by Fennark logo"/><strong>Works by Fennark</strong></div><p>Independent digital studio. Built with intent.</p><div className="footerLinks"><a href="mailto:ceo@fennark.xyz">ceo@fennark.xyz</a><a href="https://github.com/rutujdhodapkar" target="_blank" rel="noreferrer"><Github size={15}/> GitHub</a></div></footer>
 
       {contactOpen && <div className="modalBackdrop" role="presentation" onMouseDown={e => { if (e.target === e.currentTarget) setContactOpen(false); }}>
         <section className="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
           <button className="modalClose" aria-label="Close contact dialog" onClick={() => setContactOpen(false)}><X size={19}/></button>
-          <img className="modalLogo" src="/fennark-logo.webp" alt="Works by Fennark"/>
+          <img className="modalLogo" src="/fennark-logo.svg" alt="Works by Fennark"/>
           <span className="kicker">PROJECT INQUIRY · {selectedPlan.toUpperCase()}</span>
           <h2 id="contactTitle">Let's talk details.</h2>
           <p>Reach out with your idea, requirements and timeline. We'll take it from there.</p>
