@@ -72,8 +72,15 @@ function App() {
     setContactOpen(true);
   };
 
-  const whatsappMessage = encodeURIComponent("Hi! I'm interested in starting a project with Works by Fennark. Plan: " + selectedPlan + ". Let's discuss the requirements.");
-  const whatsappUrl = "https://wa.me/?text=" + whatsappMessage;
+  const whatsappMessage = encodeURIComponent(
+    "Hi Rutuj (@rutujdhodapkar)! I'm interested in starting a project with Works by Fennark.\n" +
+    "Plan: " + selectedPlan + "\n\n" +
+    "Project idea: \n" +
+    "Key requirements: \n" +
+    "Preferred technology stack: \n" +
+    "Expected timeline: "
+  );
+  const whatsappUrl = "https://wa.me/rutujdhodapkar?text=" + whatsappMessage;
 
   return (
     <div className="app">
@@ -141,7 +148,7 @@ function App() {
           <p>Tell us what you're planning. We'll help shape the scope, map the next steps and get the build moving.</p>
           <div className="finalContactActions">
             <button className="finalAction finalActionPrimary" onClick={() => openContact()}>Start a project <ArrowRight size={22}/></button>
-            <a className="finalAction" href="https://wa.me/?text=Hi%20Works%20by%20Fennark%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer"><MessageCircle size={21}/> WhatsApp us <ExternalLink size={16}/></a>
+            <a className="finalAction" href={"https://wa.me/rutujdhodapkar?text=" + encodeURIComponent("Hi Rutuj (@rutujdhodapkar)! I'd like to discuss a project with Works by Fennark.\n\nProject idea: \nKey requirements: \nPreferred technology stack: \nExpected timeline: ")} target="_blank" rel="noreferrer"><MessageCircle size={21}/> WhatsApp us <ExternalLink size={16}/></a>
             <a className="finalAction" href="mailto:ceo@fennark.xyz?subject=Project%20Inquiry"><Mail size={21}/> Email us <ExternalLink size={16}/></a>
           </div>
           <div className="finalContactDetails"><span>WHATSAPP <b>@rutujdhodapkar</b></span><span>EMAIL <b>ceo@fennark.xyz</b></span></div>
