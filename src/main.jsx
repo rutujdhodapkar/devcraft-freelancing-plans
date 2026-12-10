@@ -73,14 +73,14 @@ function App() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    "Hi Rutuj (@rutujdhodapkar)! I'm interested in starting a project with Works by Fennark.\n" +
+    "Hi! I’m reaching out to Works by Fennark. I’m @rutujdhodapkar. I’d love to discuss a project.\n" +
     "Plan: " + selectedPlan + "\n\n" +
     "Project idea: \n" +
     "Key requirements: \n" +
     "Preferred technology stack: \n" +
     "Expected timeline: "
   );
-  const whatsappUrl = "https://wa.me/rutujdhodapkar?text=" + whatsappMessage;
+  const whatsappUrl = "https://wa.me/918484880429?text=" + whatsappMessage;
 
   return (
     <div className="app">
@@ -148,7 +148,7 @@ function App() {
           <p>Tell us what you're planning. We'll help shape the scope, map the next steps and get the build moving.</p>
           <div className="finalContactActions">
             <button className="finalAction finalActionPrimary" onClick={() => openContact()}>Start a project <ArrowRight size={22}/></button>
-            <a className="finalAction" href={"https://wa.me/rutujdhodapkar?text=" + encodeURIComponent("Hi Rutuj (@rutujdhodapkar)! I'd like to discuss a project with Works by Fennark.\n\nProject idea: \nKey requirements: \nPreferred technology stack: \nExpected timeline: ")} target="_blank" rel="noreferrer"><MessageCircle size={21}/> WhatsApp us <ExternalLink size={16}/></a>
+            <a className="finalAction" href={"https://wa.me/918484880429?text=" + encodeURIComponent("Hi! I’m reaching out to Works by Fennark. I’m @rutujdhodapkar. I’d love to discuss a project.\n\nProject idea: \nKey requirements: \nPreferred technology stack: \nExpected timeline: ")} target="_blank" rel="noreferrer"><MessageCircle size={21}/> WhatsApp us <ExternalLink size={16}/></a>
             <a className="finalAction" href="mailto:ceo@fennark.xyz?subject=Project%20Inquiry"><Mail size={21}/> Email us <ExternalLink size={16}/></a>
           </div>
           <div className="finalContactDetails"><span>WHATSAPP <b>@rutujdhodapkar</b></span><span>EMAIL <b>ceo@fennark.xyz</b></span></div>
